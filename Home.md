@@ -1,0 +1,1 @@
+Welcome to the FROLSIdentification wiki! These pages are primarily to those who intend to contribute to the identification code by submitting bug reports, suggesting new features, commenting on new ideas, or simply understand the identification and analysis algorithms that were used.
