@@ -1,5 +1,3 @@
-Generalized Frequency Response Function (GFRF)
-
 Considering a NARX model, we can write the model as:
 
 ![](http://mathurl.com/jhhzfxv.png) 
@@ -17,4 +15,4 @@ where:
 
 This recursive function was implemented using the Math Toolbox of Matlab in the function [buildHn](https://github.com/rnwatanabe/FROLSIdentification/blob/master/buildHn.m).
 
-
+As for the GFRF computation just the dynamic components of the model are considered, if the NARX model has a constant term, it must be removed before the GFRF evaluation. This is done with the function [removeConstant](https://github.com/rnwatanabe/FROLSIdentification/blob/master/removeConstant.m).
