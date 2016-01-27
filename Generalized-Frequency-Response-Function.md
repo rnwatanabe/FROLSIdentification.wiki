@@ -13,8 +13,8 @@ After having the ![](http://mathurl.com/z7gppj7.png), the GFRF of degree _n_ of 
 
 where:
 
-![](http://mathurl.com/zgumz58)
+![](http://mathurl.com/zgumz58.png)
 
-This recursive function was implemented in the function [buildHn](https://github.com/rnwatanabe/FROLSIdentification/blob/master/buildHn.m).
+This recursive function was implemented using the Math Toolbox of Matlab in the function [buildHn](https://github.com/rnwatanabe/FROLSIdentification/blob/master/buildHn.m).
 
 
