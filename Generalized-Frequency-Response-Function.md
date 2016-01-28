@@ -13,6 +13,6 @@ where:
 
 ![](http://mathurl.com/zgumz58.png)
 
-This recursive function was implemented using the Math Toolbox of Matlab in the function [buildHn](https://github.com/rnwatanabe/FROLSIdentification/blob/master/buildHn.m).
+This recursive function was implemented using the Math Toolbox of Matlab in the function [buildHn](https://github.com/rnwatanabe/FROLSIdentification/blob/master/buildHn.m), which returns each _H<sub>n</sub>_.
 
 As for the GFRF computation just the dynamic components of the model are considered, if the NARX model has a constant term, it must be removed before the GFRF evaluation. This is done with the function [removeConstant](https://github.com/rnwatanabe/FROLSIdentification/blob/master/removeConstant.m).
